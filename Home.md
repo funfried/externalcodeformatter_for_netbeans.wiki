@@ -6,4 +6,4 @@ See the pages at https://github.com/markiewb/eclipsecodeformatter_for_netbeans/w
 ## Cannot choose profile using eclipse configuration file
 > In Eclipse, I chose the "Export All" option in the formatting preferences. I Browse to this .xml file with Eclipse Formatter but the profile only shows a "--Choose profile--" option. OK and Apply options are greyed out.
 
-**Answer:** The XML file is empty. Eclipse do not export default profiles, so you have to make your own ("New" button)
+**Answer:** The XML file is empty. Eclipse does not export default profiles, so you have to make your own ("New" button)
